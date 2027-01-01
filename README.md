@@ -94,6 +94,7 @@ config/          集中式配置源（唯一需要人工维护的配置目录）
 src/
   TCCEE.nsi      NSIS 安装脚本
   assets/        向导品牌位图（沿用 TCCEE 原版）
+  bars/          Default.bar / Vertical.bar 工具栏定稿母本（build_config.py 原样复制到 config/Bars/）
   icons/         icon_manifest.json、Win11Icons.rc、dllstub.c、generated/
 scripts/
   build_icon_dll.py   从 Win11 系统资源提取图标并编译 DLL
