@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "work"))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from rd import read  # noqa: E402
 
 import pefile  # noqa: E402
