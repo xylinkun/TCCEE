@@ -1,0 +1,60 @@
+﻿Total Commander 中文增强版 20270101 (11.58)
+========================================
+
+Total Commander 中文增强版 20270101 (11.58)
+项目主页：https://github.com/xylinkun/TCCEE
+
+本安装包是「第三方整合打包的 Total Commander 中文增强版」（TCCEE），并非
+Ghisler Software GmbH 官方发行版。主程序 Total Commander 为官方原版
+11.58.1 x64，未作任何二进制修改；中文语言、菜单、工具栏、精选插件与实用工具
+由第三方整合，界面美化方案源自「飞扬时空」的 TCCEE 9.3，本版本为中县百姓
+在其基础上的改进版。
+
+定位：基于官方 Total Commander、面向大众的开箱即用美化整合包。
+本包不预置任何使用数据：收藏、历史记录、自定义命令等由 Total Commander
+在使用中生成。
+
+安装内容
+--------
+* 官方 Total Commander 11.58.1 x64 及其全部官方组件（含扁平图标库默认启用）
+* 中文语言文件、中文菜单、中文帮助（中文帮助版本为 11.03）
+* TCCEE 精选插件、实用工具与原有工具栏（按钮见下）
+* 工具栏：默认工具栏（记事本按钮为随包自带的 Notepad4，另有 Shell 工具栏入口；
+  不显示 FTP 连接与「比较文件内容」；「复制路径」左侧有分隔线、右侧紧邻「复制名称」）、
+  竖直工具栏（含压缩/解压、对比文件夹/文件内容、选中文件名/扩展名/反选按钮）、
+  系统资源、控制面板与 Shell 工具栏（PWSH / PowerShell / CMD；CMD 为 TC 内置命令
+  cm_ExecuteDOS，均用程序自带图标）
+* 自定义命令：User\usercmd.ini 随包提供 em_notepad4（Notepad4 文本编辑器），
+  可在「自定义命令」中直接选用，或按注释示例自行添加
+* 默认面板：左面板三个锁定标签（家目录、Desktop、Documents，默认显示家目录），
+  右面板一个锁定标签（Downloads）；标签内不能切换目录，回车进入子目录会新开标签
+* 集中式配置目录 User\：WinCMD.ini、usercmd.ini、User.ini、TCIgnore.ini、
+  Bars\、Icons\、Language\、History\、Tools\（内置工具及其私有配置）与
+  Wincmd.key（授权文件）
+* 开始菜单「版本说明」「插件说明」在飞扬时空原版说明上方附中县百姓更新说明；
+  「帮助」菜单保留「访问飞扬时空」并新增「访问中县百姓」
+* Win11Icons.dll：128 个 Windows 11 常用图标，供自定义命令/按钮栏选用
+* Cascadia Mono 等宽字体（官方 v2407.024，Regular + Italic，SIL OFL 1.1）：
+  文件安装在 安装目录\Fonts\，并以用户级方式（无需管理员）安装到
+  %LOCALAPPDATA%\Microsoft\Windows\Fonts 并写入 HKCU 字体注册项；
+  如该目录已有同名字体则保留原文件不覆盖。文件列表默认字体即为此字体，
+  可在「配置 - 选项 - 字体」中自行更换。
+
+配置说明
+--------
+安装程序会把注册表 HKCU\Software\Ghisler\Total Commander\IniFileName
+指向 安装目录\User\WinCMD.ini，主配置以 KeyPath=%COMMANDER_PATH%\User 读取
+User\Wincmd.key，因此所有可修改配置集中在 User\ 一个目录中。
+升级安装不会覆盖 User\ 中已有的配置、授权文件与工具私有 ini；工具程序随包更新。
+历史记录由程序首次运行时在 User\ 内自行生成，安装包不预置。
+备份配置只需复制 User\ 这一个目录；重装或换机后把它放回安装目录（与
+TotalCMD64.exe 同级）。若装的是本安装包，注册表已指向 User\WinCMD.ini，直接启动即可；
+只装官方 Total Commander 或换了安装位置时，双击 User\一键启用本配置.bat 即可把
+配置入口指向该目录并启动（只写当前用户注册表，无需管理员）。
+
+许可
+----
+Total Commander 为共享软件，其授权遵循 Ghisler Software GmbH 的许可条款；
+本整合包内各插件/工具遵循各自作者的许可。随包的 Cascadia Mono 字体遵循
+SIL Open Font License 1.1（许可证见 安装目录\Fonts\OFL.txt），文件为官方
+未修改版本。本说明仅描述整合内容与配置方式，不替代任何上游软件的许可协议。

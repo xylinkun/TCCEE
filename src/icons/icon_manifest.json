@@ -1,0 +1,1034 @@
+{
+  "dll_name": "Win11Icons.dll",
+  "description": "Windows 11 常用图标资源库（128 个），供 Total Commander 自定义命令 / 工具栏按钮引用",
+  "sources": {
+    "imageres": "C:\\Windows\\SystemResources\\imageres.dll.mun",
+    "shell32": "C:\\Windows\\SystemResources\\shell32.dll.mun"
+  },
+  "icons": [
+    {
+      "index": 1,
+      "key": "folder",
+      "name": "文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 3
+    },
+    {
+      "index": 2,
+      "key": "folder_open",
+      "name": "打开的文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 5
+    },
+    {
+      "index": 3,
+      "key": "folder_select",
+      "name": "选中的文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 4
+    },
+    {
+      "index": 4,
+      "key": "folder_search",
+      "name": "搜索文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 18
+    },
+    {
+      "index": 5,
+      "key": "folder_favorite",
+      "name": "收藏文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 115
+    },
+    {
+      "index": 6,
+      "key": "folder_shortcut",
+      "name": "快捷方式文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 162
+    },
+    {
+      "index": 7,
+      "key": "folder_cloud",
+      "name": "云端文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 1040
+    },
+    {
+      "index": 8,
+      "key": "folder_checked",
+      "name": "已确认文件夹",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 166
+    },
+    {
+      "index": 9,
+      "key": "document",
+      "name": "空白文档",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 2
+    },
+    {
+      "index": 10,
+      "key": "document_text",
+      "name": "文本文档",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 90
+    },
+    {
+      "index": 11,
+      "key": "document_font",
+      "name": "字体文档",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 77
+    },
+    {
+      "index": 12,
+      "key": "document_image",
+      "name": "图片文档",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 113
+    },
+    {
+      "index": 13,
+      "key": "document_music",
+      "name": "音乐文档",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 22
+    },
+    {
+      "index": 14,
+      "key": "document_video",
+      "name": "视频文档",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 23
+    },
+    {
+      "index": 15,
+      "key": "document_list",
+      "name": "列表文档",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 112
+    },
+    {
+      "index": 16,
+      "key": "archive",
+      "name": "压缩包",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 8
+    },
+    {
+      "index": 17,
+      "key": "settings",
+      "name": "设置",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 67
+    },
+    {
+      "index": 18,
+      "key": "options",
+      "name": "选项",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 68
+    },
+    {
+      "index": 19,
+      "key": "settings_win11",
+      "name": "设置(Win11)",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 16826
+    },
+    {
+      "index": 20,
+      "key": "computer",
+      "name": "此电脑",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 100
+    },
+    {
+      "index": 21,
+      "key": "display",
+      "name": "显示/投影",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 5347
+    },
+    {
+      "index": 22,
+      "key": "screen_lock",
+      "name": "锁屏",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 5405
+    },
+    {
+      "index": 23,
+      "key": "control_panel",
+      "name": "控制面板/工具",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 69
+    },
+    {
+      "index": 24,
+      "key": "admin",
+      "name": "管理员权限",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 49
+    },
+    {
+      "index": 25,
+      "key": "user",
+      "name": "用户",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 88
+    },
+    {
+      "index": 26,
+      "key": "users",
+      "name": "用户组",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 5361
+    },
+    {
+      "index": 27,
+      "key": "user_settings",
+      "name": "用户设置",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 79
+    },
+    {
+      "index": 28,
+      "key": "power",
+      "name": "电源",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 221
+    },
+    {
+      "index": 29,
+      "key": "lock",
+      "name": "锁",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 59
+    },
+    {
+      "index": 30,
+      "key": "key",
+      "name": "密钥",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 82
+    },
+    {
+      "index": 31,
+      "key": "shield_security",
+      "name": "安全中心",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 195
+    },
+    {
+      "index": 32,
+      "key": "shield_verified",
+      "name": "已验证(盾)",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 106
+    },
+    {
+      "index": 33,
+      "key": "network_globe",
+      "name": "网络/互联网",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 25
+    },
+    {
+      "index": 34,
+      "key": "internet_search",
+      "name": "网络搜索",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 179
+    },
+    {
+      "index": 35,
+      "key": "cloud_onedrive",
+      "name": "OneDrive 云",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 1043
+    },
+    {
+      "index": 36,
+      "key": "wifi",
+      "name": "无线信号",
+      "category": "网络与设备",
+      "source": "shell32",
+      "rid": 16746
+    },
+    {
+      "index": 37,
+      "key": "airplane_mode",
+      "name": "飞行模式",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 5407
+    },
+    {
+      "index": 38,
+      "key": "signal",
+      "name": "网络信号",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 5408
+    },
+    {
+      "index": 39,
+      "key": "brightness",
+      "name": "亮度",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 5409
+    },
+    {
+      "index": 40,
+      "key": "phone",
+      "name": "手机",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 6400
+    },
+    {
+      "index": 41,
+      "key": "printer",
+      "name": "打印机",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 76
+    },
+    {
+      "index": 42,
+      "key": "volume",
+      "name": "音量",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 176
+    },
+    {
+      "index": 43,
+      "key": "camera",
+      "name": "相机",
+      "category": "网络与设备",
+      "source": "shell32",
+      "rid": 248
+    },
+    {
+      "index": 44,
+      "key": "keyboard",
+      "name": "键盘",
+      "category": "网络与设备",
+      "source": "imageres",
+      "rid": 182
+    },
+    {
+      "index": 45,
+      "key": "info",
+      "name": "信息",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 81
+    },
+    {
+      "index": 46,
+      "key": "help",
+      "name": "帮助",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 99
+    },
+    {
+      "index": 47,
+      "key": "warning",
+      "name": "警告",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 84
+    },
+    {
+      "index": 48,
+      "key": "error",
+      "name": "错误",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 89
+    },
+    {
+      "index": 49,
+      "key": "success",
+      "name": "成功",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 1400
+    },
+    {
+      "index": 50,
+      "key": "prohibited",
+      "name": "禁止",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 1027
+    },
+    {
+      "index": 51,
+      "key": "search",
+      "name": "搜索",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 177
+    },
+    {
+      "index": 52,
+      "key": "refresh",
+      "name": "刷新",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 1401
+    },
+    {
+      "index": 53,
+      "key": "sync",
+      "name": "同步",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 54
+    },
+    {
+      "index": 54,
+      "key": "download",
+      "name": "下载",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 184
+    },
+    {
+      "index": 55,
+      "key": "upload",
+      "name": "上传",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 5338
+    },
+    {
+      "index": 56,
+      "key": "share",
+      "name": "共享",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 1010
+    },
+    {
+      "index": 57,
+      "key": "terminal",
+      "name": "命令提示符",
+      "category": "应用与文档",
+      "source": "imageres",
+      "rid": 1008
+    },
+    {
+      "index": 58,
+      "key": "terminal_win11",
+      "name": "Windows 终端",
+      "category": "应用与文档",
+      "source": "imageres",
+      "rid": 5372
+    },
+    {
+      "index": 59,
+      "key": "powershell",
+      "name": "PowerShell",
+      "category": "应用与文档",
+      "source": "imageres",
+      "rid": 5302
+    },
+    {
+      "index": 60,
+      "key": "start_menu",
+      "name": "开始菜单",
+      "category": "应用与文档",
+      "source": "shell32",
+      "rid": 63010
+    },
+    {
+      "index": 61,
+      "key": "home",
+      "name": "主页",
+      "category": "应用与文档",
+      "source": "shell32",
+      "rid": 51380
+    },
+    {
+      "index": 62,
+      "key": "menu",
+      "name": "菜单",
+      "category": "应用与文档",
+      "source": "shell32",
+      "rid": 51680
+    },
+    {
+      "index": 63,
+      "key": "favorite",
+      "name": "收藏",
+      "category": "应用与文档",
+      "source": "imageres",
+      "rid": 1024
+    },
+    {
+      "index": 64,
+      "key": "clock",
+      "name": "时钟",
+      "category": "应用与文档",
+      "source": "imageres",
+      "rid": 144
+    },
+    {
+      "index": 65,
+      "key": "cd_disc",
+      "name": "光盘",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 61
+    },
+    {
+      "index": 66,
+      "key": "page_blank",
+      "name": "空白纸页",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 102
+    },
+    {
+      "index": 67,
+      "key": "disc_check",
+      "name": "检查光盘",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 146
+    },
+    {
+      "index": 68,
+      "key": "harddisk",
+      "name": "硬盘",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 1030
+    },
+    {
+      "index": 69,
+      "key": "drive_bitlocker",
+      "name": "加密驱动器",
+      "category": "文件与文件夹",
+      "source": "imageres",
+      "rid": 1031
+    },
+    {
+      "index": 70,
+      "key": "document_classic",
+      "name": "空白文档(经典)",
+      "category": "文件与文件夹",
+      "source": "shell32",
+      "rid": 133
+    },
+    {
+      "index": 71,
+      "key": "folder_docs",
+      "name": "文档文件夹",
+      "category": "文件与文件夹",
+      "source": "shell32",
+      "rid": 34
+    },
+    {
+      "index": 72,
+      "key": "network_drive",
+      "name": "网络驱动器",
+      "category": "文件与文件夹",
+      "source": "shell32",
+      "rid": 165
+    },
+    {
+      "index": 73,
+      "key": "folder_ok",
+      "name": "确认文件夹",
+      "category": "文件与文件夹",
+      "source": "shell32",
+      "rid": 210
+    },
+    {
+      "index": 74,
+      "key": "folder_new",
+      "name": "新建文件夹",
+      "category": "文件与文件夹",
+      "source": "shell32",
+      "rid": 16804
+    },
+    {
+      "index": 75,
+      "key": "video_doc",
+      "name": "视频文档",
+      "category": "文件与文件夹",
+      "source": "shell32",
+      "rid": 16825
+    },
+    {
+      "index": 76,
+      "key": "excel",
+      "name": "Excel 文档",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8301
+    },
+    {
+      "index": 77,
+      "key": "word",
+      "name": "Word 文档",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8302
+    },
+    {
+      "index": 78,
+      "key": "powerpoint",
+      "name": "PowerPoint 演示文稿",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8306
+    },
+    {
+      "index": 79,
+      "key": "onenote",
+      "name": "OneNote 笔记本",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8307
+    },
+    {
+      "index": 80,
+      "key": "publisher",
+      "name": "Publisher 文档",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8309
+    },
+    {
+      "index": 81,
+      "key": "visio",
+      "name": "Visio 图表",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8315
+    },
+    {
+      "index": 82,
+      "key": "excel_data",
+      "name": "Excel 数据表",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8317
+    },
+    {
+      "index": 83,
+      "key": "photo_info",
+      "name": "照片信息",
+      "category": "办公与文档",
+      "source": "imageres",
+      "rid": 8205
+    },
+    {
+      "index": 84,
+      "key": "cpu",
+      "name": "处理器",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 13
+    },
+    {
+      "index": 85,
+      "key": "monitor",
+      "name": "显示器",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 5403
+    },
+    {
+      "index": 86,
+      "key": "display_settings",
+      "name": "显示设置",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 5404
+    },
+    {
+      "index": 87,
+      "key": "zoom_view",
+      "name": "放大查看",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 145
+    },
+    {
+      "index": 88,
+      "key": "admin_tools",
+      "name": "管理工具",
+      "category": "系统与设置",
+      "source": "imageres",
+      "rid": 1306
+    },
+    {
+      "index": 89,
+      "key": "directory_tree",
+      "name": "目录树",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 42
+    },
+    {
+      "index": 90,
+      "key": "fonts",
+      "name": "字体",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 153
+    },
+    {
+      "index": 91,
+      "key": "control_panel_win11",
+      "name": "控制面板(Win11)",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 16814
+    },
+    {
+      "index": 92,
+      "key": "task_scheduler",
+      "name": "计划任务",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 16827
+    },
+    {
+      "index": 93,
+      "key": "date_time",
+      "name": "日期时间",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 326
+    },
+    {
+      "index": 94,
+      "key": "save",
+      "name": "保存",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 16760
+    },
+    {
+      "index": 95,
+      "key": "history",
+      "name": "历史记录",
+      "category": "系统与设置",
+      "source": "shell32",
+      "rid": 16741
+    },
+    {
+      "index": 96,
+      "key": "hyperlink",
+      "name": "超链接",
+      "category": "网络与共享",
+      "source": "imageres",
+      "rid": 185
+    },
+    {
+      "index": 97,
+      "key": "cloud",
+      "name": "云端",
+      "category": "网络与共享",
+      "source": "imageres",
+      "rid": 1404
+    },
+    {
+      "index": 98,
+      "key": "downloads_folder",
+      "name": "下载文件夹",
+      "category": "网络与共享",
+      "source": "imageres",
+      "rid": 169
+    },
+    {
+      "index": 99,
+      "key": "folder_shared",
+      "name": "共享文件夹",
+      "category": "网络与共享",
+      "source": "shell32",
+      "rid": 46
+    },
+    {
+      "index": 100,
+      "key": "import_export",
+      "name": "导入导出",
+      "category": "网络与共享",
+      "source": "shell32",
+      "rid": 16801
+    },
+    {
+      "index": 101,
+      "key": "browser",
+      "name": "浏览器",
+      "category": "网络与共享",
+      "source": "shell32",
+      "rid": 512
+    },
+    {
+      "index": 102,
+      "key": "favorites_bar",
+      "name": "收藏(星形)",
+      "category": "网络与共享",
+      "source": "shell32",
+      "rid": 44
+    },
+    {
+      "index": 103,
+      "key": "recycle_bin",
+      "name": "回收站",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 32
+    },
+    {
+      "index": 104,
+      "key": "search_classic",
+      "name": "搜索(经典)",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 23
+    },
+    {
+      "index": 105,
+      "key": "info_classic",
+      "name": "信息(经典)",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 1001
+    },
+    {
+      "index": 106,
+      "key": "warning_classic",
+      "name": "警告(经典)",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 16710
+    },
+    {
+      "index": 107,
+      "key": "blocked",
+      "name": "禁止(经典)",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 200
+    },
+    {
+      "index": 108,
+      "key": "success_classic",
+      "name": "成功(经典)",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 16802
+    },
+    {
+      "index": 109,
+      "key": "back",
+      "name": "返回",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 16803
+    },
+    {
+      "index": 110,
+      "key": "forward",
+      "name": "前进",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 16805
+    },
+    {
+      "index": 111,
+      "key": "move_up",
+      "name": "上移",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 16817
+    },
+    {
+      "index": 112,
+      "key": "delete_doc",
+      "name": "删除文档",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 16777
+    },
+    {
+      "index": 113,
+      "key": "export",
+      "name": "导出",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 241
+    },
+    {
+      "index": 114,
+      "key": "copy",
+      "name": "复制",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 243
+    },
+    {
+      "index": 115,
+      "key": "key_classic",
+      "name": "密钥(经典)",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 45
+    },
+    {
+      "index": 116,
+      "key": "padlock",
+      "name": "挂锁",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 48
+    },
+    {
+      "index": 117,
+      "key": "sync_round",
+      "name": "同步(圆形)",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 16739
+    },
+    {
+      "index": 118,
+      "key": "list_view",
+      "name": "列表视图",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 63011
+    },
+    {
+      "index": 119,
+      "key": "chart",
+      "name": "图表",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 22
+    },
+    {
+      "index": 120,
+      "key": "print",
+      "name": "打印",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 1002
+    },
+    {
+      "index": 121,
+      "key": "print_ready",
+      "name": "打印就绪",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 147
+    },
+    {
+      "index": 122,
+      "key": "device_install",
+      "name": "设备安装",
+      "category": "状态与操作",
+      "source": "shell32",
+      "rid": 27
+    },
+    {
+      "index": 123,
+      "key": "printer_classic",
+      "name": "打印机(经典)",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 5363
+    },
+    {
+      "index": 124,
+      "key": "print_queue",
+      "name": "打印队列",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 5375
+    },
+    {
+      "index": 125,
+      "key": "secure_desktop",
+      "name": "安全桌面",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 149
+    },
+    {
+      "index": 126,
+      "key": "undo",
+      "name": "撤销",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 5315
+    },
+    {
+      "index": 127,
+      "key": "task_view",
+      "name": "任务视图",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 5322
+    },
+    {
+      "index": 128,
+      "key": "folder_up",
+      "name": "返回上级",
+      "category": "状态与操作",
+      "source": "imageres",
+      "rid": 5303
+    }
+  ]
+}
