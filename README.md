@@ -25,7 +25,9 @@
 ## 安装
 
 1. 从 [Releases](https://github.com/xylinkun/TCCEE/releases) 下载
-   `TCCEE_x64_日期(11.58).exe`（版本号为 8 位构建日期，如 `20270101`）。
+   `TCCEE_x64_日期(11.58).exe`（版本号为 8 位构建日期，如 `20270101`；
+   GitHub 会把 Release 附件名里的括号替换为 `.`，即下载到的文件名为
+   `TCCEE_x64_20270101.11.58.exe`）。
 2. 双击运行，默认安装到 `%LOCALAPPDATA%\TotalCMD64`（可修改），可选开始菜单/桌面快捷方式。
 3. 完成页可直接启动 Total Commander、查看配置说明或打开项目主页。
 
